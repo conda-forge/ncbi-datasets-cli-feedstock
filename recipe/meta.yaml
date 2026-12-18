@@ -1,5 +1,5 @@
 {% set name = "ncbi-datasets-cli" %}
-{% set version = "18.44.0" %}
+{% set version = "18.44.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/ncbi/datasets/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 2bec8e889ee9e851e2aee86267ecb73aaf1bc1ff29e83b1090dc45eefaf93bac
+  sha256: 10e8861259cfb6ded8ce66172ec5508f58046b029b0bd0aea6425985969b74e7
 
 build:
   number: 0
